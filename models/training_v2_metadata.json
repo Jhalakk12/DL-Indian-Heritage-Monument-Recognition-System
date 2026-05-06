@@ -1,0 +1,21 @@
+{
+  "class_names": [
+    "Archaeological_Sites",
+    "Buddhist_and_Jain_Heritage",
+    "Colonial_Heritage",
+    "Forts",
+    "Ghats_and_Riverfront",
+    "Monuments_and_Memorials",
+    "Mughal_Architecture",
+    "Museums",
+    "Palaces",
+    "Stepwells_and_Water_Heritage",
+    "Temples",
+    "UNESCO_World_Heritage"
+  ],
+  "num_classes": 12,
+  "img_size": 128,
+  "model_name": "Virasat_MobileNetV2_v2",
+  "dataset_path": "C:\\Users\\aman2\\OneDrive\\Desktop\\Projects 6th semester\\DL-Gyaan-Deep-\\data_collection\\dataset\\training_v2",
+  "total_images": 19624
+}

@@ -1,0 +1,25 @@
+{
+  "model_name": "Virasat_MobileNetV2_v2",
+  "class_names": [
+    "Archaeological_Sites",
+    "Buddhist_and_Jain_Heritage",
+    "Colonial_Heritage",
+    "Forts",
+    "Ghats_and_Riverfront",
+    "Monuments_and_Memorials",
+    "Mughal_Architecture",
+    "Museums",
+    "Palaces",
+    "Stepwells_and_Water_Heritage",
+    "Temples",
+    "UNESCO_World_Heritage"
+  ],
+  "num_classes": 12,
+  "img_size": 128,
+  "trained_at": "2026-05-04 21:16:21",
+  "test_accuracy": 0.7249,
+  "test_top5_accuracy": 0.9689,
+  "total_training_images": 19624,
+  "phase1_best_val_acc": 0.5989,
+  "phase2_best_val_acc": 0.736
+}
